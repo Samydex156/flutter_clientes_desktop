@@ -1,0 +1,27 @@
+name: flutter_clientes
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  data_table_2: ^2.7.2
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.12.0
+  window_manager: ^0.5.1
+  flutter_dotenv: ^5.1.0
+  fluent_ui: ^4.13.0
+  community_charts_flutter: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
